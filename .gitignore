@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local data and generated outputs
+data/raw/
+data/processed/
+reports/
+results/
+
+# Environment and OS files
+.env
+.DS_Store
+
+# Personal notes
+research_summary.md
+proposal.md
+docs/current_decisions.md
+notebooks/archive/
